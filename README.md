@@ -20,6 +20,15 @@ To change the invite link on Vercel later, update `destination` in `vercel.json`
 
 To change the invite link on Railway without touching code, set the `DISCORD_INVITE_URL` environment variable in Railway.
 
+## Deploy on Netlify (Free Edge Redirect)
+
+1. Go to [app.netlify.com/start](https://app.netlify.com/start).
+2. Connect GitHub and select `siddhant-jadhav/discord-redirect`.
+3. Click **Deploy site** (no build command or publish directory needed—`netlify.toml` handles everything).
+4. Visiting `https://<your-site>.netlify.app` (or any path on it) immediately returns HTTP `302` → `https://discord.gg/r6YdHMwG4`.
+
+To change the invite link on Netlify later, edit `to` in `netlify.toml` and push to `main`.
+
 ## Run Locally
 
 ```bash

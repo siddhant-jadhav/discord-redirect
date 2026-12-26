@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://discord.gg/r6YdHMwG4"
+  status = 302
+  force = true
