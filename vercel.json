@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://discord.gg/r6YdHMwG4",
+      "statusCode": 302
+    }
+  ]
+}

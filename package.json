@@ -1,0 +1,13 @@
+{
+  "name": "discord-redirect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight backend redirect service to a Discord server invite link",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
